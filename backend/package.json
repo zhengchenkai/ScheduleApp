@@ -1,0 +1,19 @@
+{
+  "name": "rest-schedule-backend",
+  "version": "1.0.0",
+  "description": "作息APP后端API服务",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.0",
+    "express-rate-limit": "^8.5.2",
+    "mysql2": "^3.11.0",
+    "npm": "^11.17.0",
+    "start": "^5.1.0"
+  }
+}

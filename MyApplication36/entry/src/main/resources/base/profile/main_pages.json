@@ -1,0 +1,19 @@
+{
+  "src": [
+    "pages/LoginPage",
+    "pages/RegisterPage",
+    "pages/SchedulePage",
+    "pages/CalendarViewPage",
+    "pages/CheckinPage",
+    "pages/StatsPage",
+    "pages/ProfilePage",
+    "pages/EditEvent",
+    "pages/GoalDetail",
+    "pages/BirthdayPage",
+    "pages/AddBirthday",
+    "pages/AnniversaryPage",
+    "pages/AddAnniversary",
+    "pages/SleepPage",
+    "pages/NotificationPage"
+  ]
+}
